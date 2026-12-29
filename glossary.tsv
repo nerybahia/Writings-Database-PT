@@ -1,0 +1,52 @@
+# Fixed renderings, one per line. english and accepted are regular expressions (accepted ignores case).
+# check=yes: review.py lint counts both sides in every block. check=no: only shown to the reviewer.
+# This is a starting point: change any rendering you prefer, and add every name or term you settle.
+english	accepted	portuguese	check	note
+\bSmyrna\b	Esmirna	Esmirna	yes	
+\bEphesus\b	Éfeso	Éfeso	yes	
+\bAntioch\b	Antioquia	Antioquia	yes	
+\bPhiladelphia\b	Filadélfia	Filadélfia	yes	
+\bTralles\b	Trales	Trales	yes	
+\bMagnesia\b	Magnésia	Magnésia	yes	
+\bTroas\b	Trôade\b	Trôade	yes	
+\bPhilippi\b	Filipos	Filipos	yes	
+\bPolybius\b	Políbio	Políbio	yes	
+\bPolycarp\b	Policarpo	Policarpo	yes	
+\bOnesimus\b	Onésimo	Onésimo	yes	
+\bBurrhus\b	Burro	Burro	yes	
+\bCrocus\b	Croco	Croco	yes	
+\bTheophorus\b	Teóforo	Teóforo	yes	
+\bIgnatius\b	Inácio	Inácio	yes	
+\bPhilo\b	Fílon	Fílon	yes	
+\bAgathopus\b	Agat[oó]po	Agatopo	yes	
+\bBarnabas\b	Barnabé	Barnabé	yes	
+\bBryennios\b	Bryennios	Bryennios	yes	
+\bPapias\b	Papias	Papias	yes	
+\bOecumenius\b	Ecumênio	Ecumênio	yes	
+\bJustin\b	Justino	Justino	yes	
+\bC[æae]+sar\b	César	César	yes	
+\bAntoninus\b	Antonino	Antonino	yes	
+\bGranianus\b	Graniano	Graniano	yes	
+\bUrbicus\b	[UÚ]rbico	Úrbico	yes	
+\bCrescens\b	Crescente	Crescente	yes	
+\bMarcion\b	Marcião	Marcião	yes	
+\bMenander\b	Menandro	Menandro	yes	
+\bPlato\b	Platão	Platão	yes	
+\bSocrates\b	Sócrates	Sócrates	yes	
+\bHeraclitus\b	Heráclito	Heráclito	yes	
+\b[ÆA]e?sculapius\b	Esculápio	Esculápio	yes	
+\bMoses\b	Moisés	Moisés	yes	
+\bIsaiah\b	Isaías	Isaías	yes	
+\bDavid\b	Davi\b	Davi	yes	
+\b[Uu]nbegotten\b	ingênit|não[- ]gerad	não gerado	yes	ἀγέννητος: God who has no origin; "ingênito" is also right; never "unigênito", which is "only-begotten"
+\b[Oo]nly[- ]begotten\b	unigênit	unigênito	yes	
+\b[Ff]irst[- ]begotten\b	primogênit	primogênito	yes	
+\bthe Word\b	Verbo	Verbo	no	the Logos; "palavra" only for a spoken or written word
+\blived? reasonably\b|\breasonable and earnest life\b		segundo a razão	no	in Justin, living "with logos", the Word; elsewhere razoável and razoavelmente can be right
+\bimpassible\b	impassível	impassível	yes	
+\b(?:the )?(?:evil|wicked) (?:one|\[one\])		o maligno	no	"one" is not the numeral "um"
+\b[Bb]ishops?\b	bispo	bispo	no	
+\b[Pp]resbytery\b	presbitério	presbitério	yes	
+\bpresbyters?\b	presbítero	presbítero	no	
+\b[Ll]est\b		para que não; after fearing: temer que	no	purpose: "para que não". After fear or afraid: "temer que", without "não"
+\b(?:thou|thee|thy|ye)\b		tu / vós	no	thou = tu, ye = vós; never mix with você(s) in one text
